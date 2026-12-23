@@ -16,7 +16,7 @@ Issues = "https://github.com/Kmo187/whatsapp-mcp/issues"
 
 [dependency-groups]
 dev = [
-    "mypy>=1.13",
+    "mypy>=2.5.0",
     "pytest>=8.3",
     "ruff>=0.8",
 ]
